@@ -157,3 +157,24 @@ button {
   outline: none;
   border: 5px solid var(--secondary-color);
 }
+
+
+/* black text */
+body, label, h1, input, textarea {
+  color: #000;
+}
+
+input::placeholder,
+textarea::placeholder {
+  color: #000;
+  opacity: 1;
+}
+
+
+
+.error {
+  color: #dc2626;
+  font-size: 24px;
+  font-weight: 500;
+  margin: 6px 0 0 20px;
+}
